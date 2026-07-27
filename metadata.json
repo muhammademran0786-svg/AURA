@@ -1,0 +1,6 @@
+{
+  "name": "Cool Waves & Imran Auto Hub",
+  "description": "Car AC service booking for Cool Waves, spare parts inventory locator for Imran Old Motors Parts, and unified service dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
